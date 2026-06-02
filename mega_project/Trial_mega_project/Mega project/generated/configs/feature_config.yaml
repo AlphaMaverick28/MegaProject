@@ -1,0 +1,26 @@
+project: AI Multi-Agent Feature Engineering
+features:
+- name: lastsubmissiondate_month
+  description: Month extracted from date column.
+  source_columns:
+  - LastSubmissionDate
+  transformation: date_month
+- name: lastsubmissiondate_dayofweek
+  description: Day of week extracted from date column.
+  source_columns:
+  - LastSubmissionDate
+  transformation: date_dayofweek
+- name: teamname_frequency
+  description: Frequency encoding for TeamName.
+  source_columns:
+  - TeamName
+  transformation: frequency_encode
+- name: teammemberusernames_frequency
+  description: Frequency encoding for TeamMemberUserNames.
+  source_columns:
+  - TeamMemberUserNames
+  transformation: frequency_encode
+execution:
+  input: uploaded_dataframe
+  output: engineered_dataframe
+  library: pandas

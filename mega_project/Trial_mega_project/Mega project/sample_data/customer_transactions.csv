@@ -1,0 +1,9 @@
+customer_id,transaction_id,amount,quantity,transaction_date,category
+101,T1,1200,2,2026-01-03,electronics
+101,T2,850,1,2026-01-10,grocery
+102,T3,430,1,2026-01-11,grocery
+103,T4,2200,4,2026-01-12,fashion
+103,T5,640,2,2026-01-21,fashion
+103,T6,,1,2026-02-02,grocery
+104,T7,300,1,2026-02-04,books
+105,T8,990,3,2026-02-07,electronics

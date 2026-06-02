@@ -1,0 +1,32 @@
+project: AI Multi-Agent Feature Engineering
+features:
+- name: income_filled
+  description: Median-filled income value so ML models do not receive missing income.
+  source_columns:
+  - income
+  transformation: fill_numeric_median
+- name: loan_amount_filled
+  description: Null-safe copy of loan amount with correct loan-specific naming.
+  source_columns:
+  - loan_amount
+  transformation: fill_numeric_nulls
+- name: loan_amount_log
+  description: Log transformed loan amount to reduce the impact of very large loans.
+  source_columns:
+  - loan_amount
+  transformation: log1p
+- name: loan_to_income_ratio
+  description: Loan burden compared to applicant income.
+  source_columns:
+  - loan_amount
+  - income
+  transformation: safe_divide
+- name: credit_score_band
+  description: Groups credit score into simple risk bands.
+  source_columns:
+  - credit_score
+  transformation: credit_score_band
+execution:
+  input: uploaded_dataframe
+  output: engineered_dataframe
+  library: pandas

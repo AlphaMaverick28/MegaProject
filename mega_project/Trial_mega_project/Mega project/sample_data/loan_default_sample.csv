@@ -1,0 +1,9 @@
+age,income,education,job_type,years_experience,credit_score,loan_amount,marital_status,num_dependents,region,defaulted
+35,55000,Bachelor,Private,10,720,15000,Married,2,Urban,0
+28,,High School,Government,5,650,8000,Single,0,Rural,0
+42,80000,Master,Private,18,780,30000,Married,3,Urban,0
+55,120000,PhD,Private,30,810,50000,Married,4,Urban,0
+23,32000,High School,Self,1,580,5000,Single,0,Rural,1
+31,47000,Bachelor,Government,8,700,12000,Single,1,Suburban,0
+60,90000,Master,Private,35,760,20000,Divorced,2,Urban,0
+39,,Bachelor,Self,12,610,18000,Married,2,Suburban,1
